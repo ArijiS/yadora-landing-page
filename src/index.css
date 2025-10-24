@@ -1,0 +1,61 @@
+html, body{
+  box-sizing: border-box;
+  margin:0; padding:0;
+  height: 100%;
+  font-family: "poppins", sans-serif;
+  color: var(--color-primary-500);
+  
+}
+
+
+
+@import "tailwindcss";
+@import "../src/fonts/fonts.css";
+
+
+
+
+
+
+@theme{
+  /* Primary */
+  --color-primary-800: #1E1B22;
+  --color-primary-700: #221F26;
+  --color-primary-600: #27232B;
+  --color-primary-500: #2B2730;
+  --color-primary-400: #403D45;
+  --color-primary-300: #555259;
+  --color-primary-200: #6B686E;
+  --color-primary-50:  #AAA9AC;
+
+  /* Accent */
+  --color-accent-800: #b38135;
+  --color-accent-700: #cc933d;
+  --color-accent-600: #e6a644;
+  --color-accent-500: #FFB84C;
+  --color-accent-400: #ffbf5e;
+  --color-accent-300: #ffc670;
+  --color-accent-200: #FFCD82;
+
+  /* Other / Whites */
+  --color-white-shade: #F6F6F6;
+
+  }
+
+@keyframes marquee {
+
+  from{
+    transform: translateX(0%);
+  }
+  to{
+    transform: translateX(-100%);
+  }
+}
+
+.animate-marquee{
+  animation: marquee 30s linear infinite;
+  }
+
+.animate-marquee-slowed{
+  animation: marquee 50s linear infinite;
+}
